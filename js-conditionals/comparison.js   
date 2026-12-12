@@ -1,0 +1,100 @@
+/**
+ * ============================================================================
+ *       JAVASCRIPT COMPARISON IN ACTION: NUMBERS, VARIABLES & === vs ==
+ * ============================================================================
+ * Concept: Ei file-e amra shorasori number ar variable-er moddhe compare
+ *          kore dekhbo JS kon khetre `true` dey ar kon khetre `false` dey.
+ *          Shobcheye important part hocche `==` vs `===` ebong `!=` vs `!==`!
+ * ============================================================================
+ */
+
+
+/**
+ * 1. DIRECT NUMBER COMPARISONS (>, <, ==, >=, <=)
+ * ----------------------------------------------------------------------------
+ * Concept: Duita shongkhar moddhe boro, choto ba soman check kora.
+ *
+ * Real-World Example (E-Commerce Cart & Delivery Logic):
+ *  - Dhore nao free delivery-r minimum order limit hocche `10` dollar/taka.
+ *    Customer-er cart amount `5`, `10`, `15`, ba `100` hole condition-gulo
+ *    kivabe kaj korbe ta niche dekho:
+ */
+
+console.log("5 > 10   :", 5 > 10);       // Output: false (5 ki 10-er boro? Na)
+console.log("5 < 10   :", 5 < 10);       // Output: true  (5 ki 10-er choto? Ha)
+console.log("5 == 10  :", 5 == 10);      // Output: false (5 ki 10-er soman? Na)
+console.log("10 == 10 :", 10 == 10);     // Output: true  (10 ki 10-er soman? Ha)
+console.log("15 >= 10 :", 15 >= 10);     // Output: true  (15 ki 10-er boro ba soman? Ha, boro)
+console.log("5 >= 10  :", 5 >= 10);      // Output: false (5 boro-o na, soman-o na)
+console.log("5 <= 10  :", 5 <= 10);      // Output: true  (5 ki 10-er choto ba soman? Ha, choto)
+console.log("10 <= 10 :", 10 <= 10);     // Output: true  (10 choto na holeo SOMAN, tai true!)
+console.log("100 <= 10:", 100 <= 10);    // Output: false (100 choto-o na, soman-o na)
+
+// Decimal / Float Comparison:
+console.log("10 == 10.1:", 10 == 10.1);  // Output: false (0.1 beshi ache, tai soman noy)
+
+
+/**
+ * 2. COMPARING VARIABLES (Bazarer Dam Tulona)
+ * ----------------------------------------------------------------------------
+ * Concept: Real project-e amra direct number na likhe variable-er vitore
+ *          value rekhe compare kori, jate dam poriborton hole code auto update hoy.
+ *
+ * Real-World Example (Grocery App Price Comparison):
+ *  - Peyara 40 taka ar Apple 250 taka. App-e user jokhon "Sort: Low to High"
+ *    ba budget filter dey, tokhon ei variable comparison-i kaj kore.
+ */
+
+var peyaraPrice = 40;
+var applePrice = 250;
+
+console.log("peyaraPrice > applePrice:", peyaraPrice > applePrice); // Output: false (40 > 250 mittha)
+console.log("peyaraPrice < applePrice:", peyaraPrice < applePrice); // Output: true  (40 < 250 sotti)
+
+
+/**
+ * ============================================================================
+ * 3. LOOSE EQUAL (==) vs STRICT EQUAL (===) -> INTERVIEW FAVORITE!
+ * ============================================================================
+ *  - `==`  (Double Equal / Loose) : Shudhu VALUE (man) check kore. Data type
+ *                                   alada hole JS nije theke convert kore
+ *                                   milanor cheshta kore!
+ *  - `===` (Triple Equal / Strict): VALUE ebong DATA TYPE (number/string)
+ *                                   DUITAI exact milte hobe!
+ *
+ * Real-World Example (Login PIN / Coupon Verification):
+ *  - Database-e user-er PIN save ache Number `10` hishebe, ar user form-e
+ *    type korlo String `'10'`.
+ *  - `==` use korle JS type ignore kore `true` bolbe (eta boro security bug
+ *    toiri korte pare!).
+ *  - `===` use korle JS bolbe: "Ekta Number, arekta String—era soman NOY (`false`)!"
+ *  - Pro Rule: Real-world JS development-e 99% khetre `===` use korbe!
+ */
+
+console.log("10 == '10'  :", 10 == '10');       // Output: true  (Shudhu man 10 dekheche)
+console.log("10 === '10' :", 10 === '10');      // Output: false (Number !== String)
+console.log("120 === 'tomato':", 120 === 'tomato'); // Output: false (Man + Type konotai mileni)
+
+
+/**
+ * ============================================================================
+ * 4. LOOSE NOT EQUAL (!=) vs STRICT NOT EQUAL (!==)
+ * ============================================================================
+ * Concept: Ekhane matha thanda rekhe ulto vabe chinta korte hobe!
+ *
+ *  - `10 != '10'` ("10 ki '10' er osoman?"):
+ *     Jehetu `!=` holo `==` er ulto (loose), tai she type ignore kore 10 ar
+ *     '10'-ke SOMAN dhore ney. Tai "era osoman" kothata MITTHA -> `false`!
+ *
+ *  - `10 !== '10'` ("10 ki '10' er strictly osoman?"):
+ *     Jehetu `!==` holo `===` er ulto (strict), she dekhe ekta Number ar
+ *     arekta String—mane era sotti-i ALADA! Tai output -> `true`!
+ *
+ * Real-World Example:
+ *  - Cart Item Check: Backend theke product ID number `10` ashlo, ar URL
+ *    theke string `'10'` ashlo. `!==` diye check korle bug-ta sathe sathe
+ *    dhora porbe!
+ */
+
+console.log("10 != '10'  :", 10 != '10');       // Output: false (Loose check-e tara soman)
+console.log("10 !== '10' :", 10 !== '10');      // Output: true  (Strict check-e tara alada!)

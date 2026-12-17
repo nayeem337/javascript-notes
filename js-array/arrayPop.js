@@ -22,6 +22,7 @@
  */
 
 
+
 /**
  * 1. BASIC .pop(): DIRECTLY REMOVING LAST ELEMENTS (SIMPLE EXAMPLE)
  * ----------------------------------------------------------------------------
@@ -36,6 +37,7 @@
  *  - 2nd `friends.pop()` -> `'gelam'` remove holo!
  *                           Baki array: [ 'balam', 'kalam', 'salam' ]
  */
+
 
 const friends = ['balam', 'kalam', 'salam', 'gelam', 'pailam'];
 // friends.push('khailam');

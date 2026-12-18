@@ -33,6 +33,7 @@
  *    (Kheyal koro: `98` age thekei chilo, tao notun kore sheshe add hoyeche!)
  */
 
+
 const ages = [];
 const numbers = [12, 87, 98, 45];
 
@@ -58,6 +59,7 @@ console.log("After push :", numbers);
  *          hoy, tarpor user input / API / loop theke ekta ekta kore data
  *          `.push()` kore vora hoy.
  */
+
 
 ages.push(18);
 ages.push(21, 25);

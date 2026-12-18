@@ -119,6 +119,7 @@ console.log("Updated Total Bill:", totalBill);   // Output: 1700
  *    eta real project-e avoid kora bhalo.
  */
 
+
 console.log("\n--- Traps & Modern Shortcut ---");
 console.log("Out of bounds (numbers[10]):", numbers[10]);            // Output: undefined
 console.log("Negative bracket (numbers[-1]):", numbers[-1]);         // Output: undefined

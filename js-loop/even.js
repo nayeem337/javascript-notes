@@ -115,6 +115,7 @@ while (evenNum <= 10) {
     console.log(evenNum);
     evenNum += 2;
 }
+
 // Output:
 // 2
 // 4

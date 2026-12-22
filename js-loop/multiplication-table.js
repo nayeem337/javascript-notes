@@ -1,9 +1,9 @@
 /**
  * ============================================================================
- *       JAVASCRIPT LOOP TASK: MULTIPLICATION TABLE OF 5 (while & for)
+ *       JAVASCRIPT LOOP : MULTIPLICATION TABLE OF 5 (while & for)
  * ============================================================================
  *
- * Task Statement:
+ * Statement:
  * - "As Ersa is learning now, she wants to explore more and more. Tell Ersa
  *    to generate a multiplication table for number 5"
  *
@@ -81,7 +81,7 @@ console.log('Loop শেষে i-এর মান:', i);
 
 /**
  * ============================================================================
- * 2. SAME TASK WITH for LOOP (বিকল্প ফর্ম)
+ * 2. SAME WITH for LOOP (বিকল্প ফর্ম)
  * ============================================================================
  *
  * - একই লজিক `for` loop-এ লিখলে initialization, condition ও increment এক

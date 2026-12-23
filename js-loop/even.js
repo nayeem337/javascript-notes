@@ -80,6 +80,7 @@ while (num <= 10) {
     num++;
 }
 
+
 // Output:
 // 1
 // 2
